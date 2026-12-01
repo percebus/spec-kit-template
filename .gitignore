@@ -2,7 +2,12 @@
 tmp/
 
 # spec-kit
+.specify/*
 .specify/**/*.cache
+.specify/scripts/
+.specify/integrations/
+.github/skills/
+
 
 ##################################
 ### VisualStudioCode.gitignore ### SRC: https://github.com/github/gitignore/blob/main/Global/VisualStudioCode.gitignore
