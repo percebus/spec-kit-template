@@ -6,7 +6,6 @@ tmp/
 .specify/**/*.cache
 .specify/scripts/
 .specify/integrations/
-.github/skills/
 
 
 ##################################
