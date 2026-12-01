@@ -2,9 +2,11 @@
 tmp/
 
 # spec-kit
+.specify/*
 .specify/**/*.cache
 .specify/scripts/
 .specify/integrations/
+.github/skills/
 
 
 ##################################
